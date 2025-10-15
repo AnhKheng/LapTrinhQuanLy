@@ -1,0 +1,22 @@
+D:\DoAn_Quản lý cửa hàng điện tử\CuaHangDienTu\BUS\obj\Debug\BUS.csproj.AssemblyReference.cache
+D:\DoAn_Quản lý cửa hàng điện tử\CuaHangDienTu\BUS\obj\Debug\BUS.csproj.CoreCompileInputs.cache
+D:\DoAn_Quản lý cửa hàng điện tử\CuaHangDienTu\BUS\bin\Debug\BUS.dll
+D:\DoAn_Quản lý cửa hàng điện tử\CuaHangDienTu\BUS\bin\Debug\BUS.pdb
+D:\DoAn_Quản lý cửa hàng điện tử\CuaHangDienTu\BUS\bin\Debug\DAO.dll
+D:\DoAn_Quản lý cửa hàng điện tử\CuaHangDienTu\BUS\bin\Debug\DTO.dll
+D:\DoAn_Quản lý cửa hàng điện tử\CuaHangDienTu\BUS\bin\Debug\DAO.pdb
+D:\DoAn_Quản lý cửa hàng điện tử\CuaHangDienTu\BUS\bin\Debug\DTO.pdb
+D:\DoAn_Quản lý cửa hàng điện tử\CuaHangDienTu\BUS\obj\Debug\BUS.csproj.Up2Date
+D:\DoAn_Quản lý cửa hàng điện tử\CuaHangDienTu\BUS\obj\Debug\BUS.dll
+D:\DoAn_Quản lý cửa hàng điện tử\CuaHangDienTu\BUS\obj\Debug\BUS.pdb
+D:\DoAn_LTQL\CuaHangDienTu\BUS\bin\Debug\BUS.dll
+D:\DoAn_LTQL\CuaHangDienTu\BUS\bin\Debug\BUS.pdb
+D:\DoAn_LTQL\CuaHangDienTu\BUS\bin\Debug\DAO.dll
+D:\DoAn_LTQL\CuaHangDienTu\BUS\bin\Debug\DTO.dll
+D:\DoAn_LTQL\CuaHangDienTu\BUS\bin\Debug\DAO.pdb
+D:\DoAn_LTQL\CuaHangDienTu\BUS\bin\Debug\DTO.pdb
+D:\DoAn_LTQL\CuaHangDienTu\BUS\obj\Debug\BUS.csproj.AssemblyReference.cache
+D:\DoAn_LTQL\CuaHangDienTu\BUS\obj\Debug\BUS.csproj.CoreCompileInputs.cache
+D:\DoAn_LTQL\CuaHangDienTu\BUS\obj\Debug\BUS.csproj.Up2Date
+D:\DoAn_LTQL\CuaHangDienTu\BUS\obj\Debug\BUS.dll
+D:\DoAn_LTQL\CuaHangDienTu\BUS\obj\Debug\BUS.pdb

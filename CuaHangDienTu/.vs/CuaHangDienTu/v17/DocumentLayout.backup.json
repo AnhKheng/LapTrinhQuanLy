@@ -1,0 +1,521 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DoAn_LTQL\\CuaHangDienTu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frm_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frm_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frm_banhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_banhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frm_banhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_banhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|d:\\doan_ltql\\cuahangdientu\\gui\\frm_nhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_nhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|d:\\doan_ltql\\cuahangdientu\\gui\\frm_baocaohoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_baocaohoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|d:\\doan_ltql\\cuahangdientu\\gui\\report_hoadon.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\report_hoadon.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|d:\\doan_ltql\\cuahangdientu\\gui\\frm_baocaohoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_baocaohoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frm_nhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_nhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57085DDF-9DDF-4204-BD56-D8081E7E69A9}|BUS\\BUS.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\bus\\sanpham_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57085DDF-9DDF-4204-BD56-D8081E7E69A9}|BUS\\BUS.csproj|solutionrelative:bus\\sanpham_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57085DDF-9DDF-4204-BD56-D8081E7E69A9}|BUS\\BUS.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\bus\\taikhoan_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57085DDF-9DDF-4204-BD56-D8081E7E69A9}|BUS\\BUS.csproj|solutionrelative:bus\\taikhoan_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57085DDF-9DDF-4204-BD56-D8081E7E69A9}|BUS\\BUS.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\bus\\nhanvien_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57085DDF-9DDF-4204-BD56-D8081E7E69A9}|BUS\\BUS.csproj|solutionrelative:bus\\nhanvien_bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DAD63F6-D531-493F-9BD2-23C19A7BF2BC}|DAO\\DAO.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\dao\\sanpham_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DAD63F6-D531-493F-9BD2-23C19A7BF2BC}|DAO\\DAO.csproj|solutionrelative:dao\\sanpham_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89AC52DF-9D6A-4FE8-8576-EE7BA2DC5384}|DTO\\DTO.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\dto\\sanpham_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89AC52DF-9D6A-4FE8-8576-EE7BA2DC5384}|DTO\\DTO.csproj|solutionrelative:dto\\sanpham_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DAD63F6-D531-493F-9BD2-23C19A7BF2BC}|DAO\\DAO.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\dao\\nhanvien_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DAD63F6-D531-493F-9BD2-23C19A7BF2BC}|DAO\\DAO.csproj|solutionrelative:dao\\nhanvien_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frm_taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frm_taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DAD63F6-D531-493F-9BD2-23C19A7BF2BC}|DAO\\DAO.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\dao\\taikhoan_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DAD63F6-D531-493F-9BD2-23C19A7BF2BC}|DAO\\DAO.csproj|solutionrelative:dao\\taikhoan_dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89AC52DF-9D6A-4FE8-8576-EE7BA2DC5384}|DTO\\DTO.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\dto\\taikhoan_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89AC52DF-9D6A-4FE8-8576-EE7BA2DC5384}|DTO\\DTO.csproj|solutionrelative:dto\\taikhoan_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frm_doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frm_dmsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_dmsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frm_ncc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_ncc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frm_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frm_hoadonban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_hoadonban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|D:\\DoAn_LTQL\\CuaHangDienTu\\gui\\frm_doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{610FFC7C-99DB-4F51-83EB-83B0A426B071}|GUI\\GUI.csproj|solutionrelative:gui\\frm_doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frm_BaoCaoHoaDon.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_BaoCaoHoaDon.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_BaoCaoHoaDon.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_BaoCaoHoaDon.cs",
+              "RelativeToolTip": "GUI\\frm_BaoCaoHoaDon.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAIAwwC4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T00:35:19.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frm_NhapHang.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_NhapHang.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_NhapHang.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_NhapHang.cs",
+              "RelativeToolTip": "GUI\\frm_NhapHang.cs",
+              "ViewState": "AgIAAC0BAAAAAAAAAAAwwEsBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T03:45:43.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frm_NhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_NhanVien.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_NhanVien.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_NhanVien.cs [Design]",
+              "RelativeToolTip": "GUI\\frm_NhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T16:01:54.091Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frm_BanHang.cs [Design]",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_BanHang.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_BanHang.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_BanHang.cs [Design]",
+              "RelativeToolTip": "GUI\\frm_BanHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T03:32:02.03Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frm_BanHang.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_BanHang.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_BanHang.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_BanHang.cs",
+              "RelativeToolTip": "GUI\\frm_BanHang.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAhwHUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T03:22:09.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frm_NhanVien.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_NhanVien.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_NhanVien.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_NhanVien.cs",
+              "RelativeToolTip": "GUI\\frm_NhanVien.cs",
+              "ViewState": "AgIAAPMAAAAAAAAAAAAWwAcBAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T16:01:55.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frm_BaoCaoHoaDon.cs [Design]",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_BaoCaoHoaDon.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_BaoCaoHoaDon.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_BaoCaoHoaDon.cs [Design]",
+              "RelativeToolTip": "GUI\\frm_BaoCaoHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T00:25:26.882Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Report_HoaDon.rdlc [Design]",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\Report_HoaDon.rdlc",
+              "RelativeDocumentMoniker": "GUI\\Report_HoaDon.rdlc",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\Report_HoaDon.rdlc [Design]",
+              "RelativeToolTip": "GUI\\Report_HoaDon.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2025-05-23T00:27:04.397Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frm_NhapHang.cs [Design]",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_NhapHang.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_NhapHang.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_NhapHang.cs [Design]",
+              "RelativeToolTip": "GUI\\frm_NhapHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T03:45:41.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SanPham_BUS.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\BUS\\SanPham_BUS.cs",
+              "RelativeDocumentMoniker": "BUS\\SanPham_BUS.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\BUS\\SanPham_BUS.cs",
+              "RelativeToolTip": "BUS\\SanPham_BUS.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T16:47:09.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaiKhoan_BUS.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\BUS\\TaiKhoan_BUS.cs",
+              "RelativeDocumentMoniker": "BUS\\TaiKhoan_BUS.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\BUS\\TaiKhoan_BUS.cs",
+              "RelativeToolTip": "BUS\\TaiKhoan_BUS.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBQAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T16:28:02.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NhanVien_BUS.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\BUS\\NhanVien_BUS.cs",
+              "RelativeDocumentMoniker": "BUS\\NhanVien_BUS.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\BUS\\NhanVien_BUS.cs",
+              "RelativeToolTip": "BUS\\NhanVien_BUS.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T16:45:05.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SanPham_DAO.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\DAO\\SanPham_DAO.cs",
+              "RelativeDocumentMoniker": "DAO\\SanPham_DAO.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\DAO\\SanPham_DAO.cs",
+              "RelativeToolTip": "DAO\\SanPham_DAO.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAQwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T16:46:50.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SanPham_DTO.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\DTO\\SanPham_DTO.cs",
+              "RelativeDocumentMoniker": "DTO\\SanPham_DTO.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\DTO\\SanPham_DTO.cs",
+              "RelativeToolTip": "DTO\\SanPham_DTO.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAQwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T16:46:16.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frm_TaiKhoan.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_TaiKhoan.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_TaiKhoan.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_TaiKhoan.cs",
+              "RelativeToolTip": "GUI\\frm_TaiKhoan.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAmwKIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T15:02:15.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frm_TaiKhoan.cs [Design]",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_TaiKhoan.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_TaiKhoan.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_TaiKhoan.cs [Design]",
+              "RelativeToolTip": "GUI\\frm_TaiKhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T16:08:38.172Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frmMain.cs",
+              "RelativeDocumentMoniker": "GUI\\frmMain.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frmMain.cs",
+              "RelativeToolTip": "GUI\\frmMain.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwCcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T15:35:02.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NhanVien_DAO.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\DAO\\NhanVien_DAO.cs",
+              "RelativeDocumentMoniker": "DAO\\NhanVien_DAO.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\DAO\\NhanVien_DAO.cs",
+              "RelativeToolTip": "DAO\\NhanVien_DAO.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAIwIIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T16:02:23.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frmMain.cs",
+              "RelativeDocumentMoniker": "GUI\\frmMain.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frmMain.cs [Design]",
+              "RelativeToolTip": "GUI\\frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T16:08:40.568Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmDangNhap.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "GUI\\frmDangNhap.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frmDangNhap.cs",
+              "RelativeToolTip": "GUI\\frmDangNhap.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwDMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T16:28:52.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\Program.cs",
+              "RelativeDocumentMoniker": "GUI\\Program.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\Program.cs",
+              "RelativeToolTip": "GUI\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T16:30:45.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TaiKhoan_DTO.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\DTO\\TaiKhoan_DTO.cs",
+              "RelativeDocumentMoniker": "DTO\\TaiKhoan_DTO.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\DTO\\TaiKhoan_DTO.cs",
+              "RelativeToolTip": "DTO\\TaiKhoan_DTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T16:27:25.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TaiKhoan_DAO.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\DAO\\TaiKhoan_DAO.cs",
+              "RelativeDocumentMoniker": "DAO\\TaiKhoan_DAO.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\DAO\\TaiKhoan_DAO.cs",
+              "RelativeToolTip": "DAO\\TaiKhoan_DAO.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwEEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T15:04:34.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "frm_DoiMatKhau.cs [Design]",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_DoiMatKhau.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_DoiMatKhau.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_DoiMatKhau.cs [Design]",
+              "RelativeToolTip": "GUI\\frm_DoiMatKhau.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T15:54:28.574Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "frm_NCC.cs [Design]",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_NCC.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_NCC.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_NCC.cs [Design]",
+              "RelativeToolTip": "GUI\\frm_NCC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T04:14:41.75Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "frm_dmSanPham.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_dmSanPham.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_dmSanPham.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_dmSanPham.cs",
+              "RelativeToolTip": "GUI\\frm_dmSanPham.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAgwNYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T06:05:58.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "frm_KhachHang.cs [Design]",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_KhachHang.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_KhachHang.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_KhachHang.cs [Design]",
+              "RelativeToolTip": "GUI\\frm_KhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T04:00:01.025Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "frm_HoaDonBan.cs [Design]",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_HoaDonBan.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_HoaDonBan.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_HoaDonBan.cs [Design]",
+              "RelativeToolTip": "GUI\\frm_HoaDonBan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T03:53:43.862Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "frmDangNhap.cs [Design]",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "GUI\\frmDangNhap.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frmDangNhap.cs [Design]",
+              "RelativeToolTip": "GUI\\frmDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T16:08:35.096Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "frm_DoiMatKhau.cs",
+              "DocumentMoniker": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_DoiMatKhau.cs",
+              "RelativeDocumentMoniker": "GUI\\frm_DoiMatKhau.cs",
+              "ToolTip": "D:\\DoAn_LTQL\\CuaHangDienTu\\GUI\\frm_DoiMatKhau.cs",
+              "RelativeToolTip": "GUI\\frm_DoiMatKhau.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAWwCsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T15:57:05.64Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
